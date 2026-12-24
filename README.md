@@ -12,5 +12,6 @@ pip install numpy pandas scikit-learn
 python pi_rgs_core.py      # short check on random numbers
 ```
 
-The hyperparameters are listed in Table 2 of the paper. The datasets are public; their links are
-given in the Data availability statement.
+The key hyperparameters are listed in Table 2 of the paper, and the complete settings in Table S10
+of the Supplementary Material. The datasets are public; their links are given in the Data
+availability statement.
